@@ -95,8 +95,6 @@ crashlytics-build.properties
 *.tmp
 *.pdb
 
-# Python 서버
-/AppleServer/
 
 # 기타
 *.log
